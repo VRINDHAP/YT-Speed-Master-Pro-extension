@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      width: 200px;
+      padding: 15px;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #343030;
+    }
+    h3 {
+      text-align: center;
+      margin-top: 0;
+      font-size: 16px;
+      color: #ff0000;
+    }
+    /* Creates a nice 2-column layout for the buttons */
+    #button-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    button {
+      padding: 8px;
+      cursor: pointer;
+      background-color: #dfc8c8;
+      color: #333;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-weight: bold;
+      transition: all 0.2s;
+    }
+    button:hover {
+      background-color: #ff0000;
+      color: rgb(83, 66, 66);
+      border-color: #cc0000;
+    }
+  </style>
+</head>
+<body>
+  <h3>YT Speed Master</h3>
+  <div id="button-container"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

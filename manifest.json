@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "YT Speed Master Pro",
+  "version": "1.0",
+  "description": "Unlock video speeds from 1x to 16x on YouTube.",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "host_permissions": ["https://www.youtube.com/*"]
+}
